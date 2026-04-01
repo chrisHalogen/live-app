@@ -1,0 +1,15 @@
+# Security
+.env
+
+# Node/React
+node_modules/
+dist/
+build/
+
+# Python/Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# OS Files
+.DS_Store
